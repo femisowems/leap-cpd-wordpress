@@ -8,3 +8,7 @@ wp-content/plugins/
 *.zip
 .env
 .env.*
+
+# Packages / dependencies
+vendor/
+node_modules/
