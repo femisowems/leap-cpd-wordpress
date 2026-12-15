@@ -1,0 +1,10 @@
+# Never commit WordPress core, config, uploads, or database dumps
+wp-config.php
+wp-admin/
+wp-includes/
+wp-content/uploads/
+wp-content/plugins/
+*.sql
+*.zip
+.env
+.env.*
